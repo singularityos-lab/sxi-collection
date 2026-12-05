@@ -20,3 +20,7 @@ sxi pack -roots roots -o app-1.sxi App.sxi > app-1.json
 sxi index add -index index.json -pack app-1.json -url URL -name App
 sxi index sign -index index.json -key signing.key -certs index.certs -root root.pub
 ```
+
+## Icons
+
+`icons/dev.sinty.android.svg` modifies the Android robot, created and shared by Google and used according to the terms of the Creative Commons 3.0 Attribution License.
