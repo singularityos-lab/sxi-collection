@@ -30,11 +30,25 @@ def wanted(names: str) -> list[dict]:
     return [app for app in apps if not chosen or app["id"] in chosen]
 
 
+def arches(app: dict) -> list[str]:
+    chosen = app.get("arches", list(ARCHES))
+    unknown = set(chosen) - set(ARCHES)
+    if unknown:
+        raise SystemExit(f"{app['id']}: unknown arches {' '.join(sorted(unknown))}")
+    return chosen
+
+
+def kind(app: dict) -> str:
+    return "guest" if "guest" in app else "meson"
+
+
 def matrix(args: argparse.Namespace) -> None:
+    apps = wanted(args.apps)
     include = [
-        {"id": app["id"], "arch": arch} for app in wanted(args.apps) for arch in ARCHES
+        {"id": app["id"], "arch": arch, "kind": kind(app)} for app in apps for arch in arches(app)
     ]
     print("matrix=" + json.dumps({"include": include}, separators=(",", ":")))
+    print("guest=" + str(any(kind(app) == "guest" for app in apps)).lower())
 
 
 def select(args: argparse.Namespace) -> None:
@@ -52,10 +66,13 @@ def select(args: argparse.Namespace) -> None:
 
     results = []
     for app in wanted(args.apps):
-        for arch in ARCHES:
+        for arch in arches(app):
             built = args.built / f"payload-{app['id']}-{arch}"
             result = {"id": app["id"], "name": app["name"], "repo": app["repo"],
                       "commit": app["commit"], "arch": arch, "status": "failed"}
+            if "guest" in app:
+                result["image"] = app["guest"]["image"]
+                result["state_schema"] = app["guest"]["state_schema"]
             results.append(result)
             if not (built / "payload.tar").is_file():
                 continue
@@ -108,23 +125,31 @@ def sign(args: argparse.Namespace) -> None:
             continue
         app_id, arch = result["id"], result["arch"]
         payload = args.work / app_id / arch
-        names = sorted(path.name for path in (payload / "bin").iterdir())
-        main_binary = result["repo"] if result["repo"] in names else names[0]
+        if "image" in result:
+            image_path = result["image"]
+        else:
+            names = sorted(path.name for path in (payload / "bin").iterdir())
+            image_path = "bin/" + (result["repo"] if result["repo"] in names else names[0])
         sequence = highest[app_id] + 1
         highest[app_id] = sequence
         base = f"{app_id}-{sequence}"
         spec = args.work / f"{base}.spec.json"
-        spec.write_text(json.dumps({
+        description = {
             "id": app_id, "name": result["name"], "version": result["version"],
             "sequence": sequence,
-            "entries": [{"arch": arch, "image": f"bin/{main_binary}", "personality": "linux"}],
-        }))
+            "entries": [{"arch": arch, "image": image_path, "personality": "linux"}],
+        }
+        if "state_schema" in result:
+            description["state_schema"] = result["state_schema"]
+        spec.write_text(json.dumps(description))
         bundle = args.work / f"{base}.bundle"
         packed = args.work / f"{base}.pack.json"
         image = args.out / f"{base}.sxi"
         run(args.sxi, "build", "-spec", spec, "-payload", payload, "-root", args.root,
             "-key", args.key, "-certs", args.certs, "-o", bundle)
         run(args.sxi, "pack", "-roots", args.root.parent, "-o", image, bundle, output=packed)
+        run("chmod", "-R", "u+w", bundle)
+        shutil.rmtree(bundle)
         url = f"https://github.com/{REPOSITORY}/releases/download/{base}/{base}.sxi"
         run(args.sxi, "index", "add", "-index", signed_index, "-arch", arch,
             "-pack", packed, "-url", url)

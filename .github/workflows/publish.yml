@@ -27,6 +27,7 @@ jobs:
     outputs:
       matrix: ${{ steps.matrix.outputs.matrix }}
       sxi: ${{ steps.matrix.outputs.sxi }}
+      guest: ${{ steps.matrix.outputs.guest }}
       root: ${{ steps.matrix.outputs.root }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -76,7 +77,7 @@ jobs:
       max-parallel: 20
       matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: ${{ matrix.kind == 'guest' && 120 || 45 }}
     env:
       ID: ${{ matrix.id }}
       ARCH: ${{ matrix.arch }}
@@ -84,17 +85,38 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
+      - name: Make room for guest images
+        if: ${{ matrix.kind == 'guest' }}
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h "$RUNNER_TEMP"
+      - name: Install the tools a guest build needs
+        if: ${{ matrix.kind == 'guest' }}
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq erofs-utils flex bison bc libelf-dev libssl-dev
       - name: Fetch the SDK
+        if: ${{ matrix.kind == 'meson' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash ci/fetch-sdk.sh "$ARCH" "$RUNNER_TEMP/sdk"
       - name: Install the host tools the SDK expects
+        if: ${{ matrix.kind == 'meson' }}
         run: |
           set -euo pipefail
           sudo apt-get update -qq
           sudo apt-get install -y -qq sassc
       - name: Build the application
-        run: bash ci/build-app.sh "$ID" "$ARCH" "$RUNNER_TEMP/out"
+        env:
+          KIND: ${{ matrix.kind }}
+        run: |
+          set -euo pipefail
+          if [ "$KIND" = guest ]; then
+            bash ci/build-guest.sh "$ID" "$ARCH" "$RUNNER_TEMP/out"
+          else
+            bash ci/build-app.sh "$ID" "$ARCH" "$RUNNER_TEMP/out"
+          fi
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: payload-${{ matrix.id }}-${{ matrix.arch }}
@@ -109,6 +131,11 @@ jobs:
     outputs:
       compatible: ${{ steps.select.outputs.compatible }}
     steps:
+      - name: Make room for guest images
+        if: ${{ needs.plan.outputs.guest == 'true' }}
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h "$RUNNER_TEMP"
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
@@ -145,6 +172,11 @@ jobs:
     outputs:
       base: ${{ steps.base.outputs.base }}
     steps:
+      - name: Make room for guest images
+        if: ${{ needs.plan.outputs.guest == 'true' }}
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h "$RUNNER_TEMP"
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false

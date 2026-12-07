@@ -93,9 +93,10 @@ def check(payload: Path, abi: dict, stable: Stable) -> dict:
             path = Path(base, name)
             if path.is_symlink():
                 continue
-            data = path.read_bytes()
-            if data[:4] == b"\x7fELF":
-                own[str(path.relative_to(payload))] = dynamic(data)
+            with path.open("rb") as stream:
+                if stream.read(4) != b"\x7fELF":
+                    continue
+            own[str(path.relative_to(payload))] = dynamic(path.read_bytes())
 
     bundled = {posixpath.basename(path): own[path][2] for path in own}
     for path in payload.rglob("*.so*"):
