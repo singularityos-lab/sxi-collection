@@ -36,6 +36,8 @@ rm -rf "$work/kernel/linux" "$work/linux.tar.xz"
 mkdir "$work/images"
 mv "$work/kernel/kernel" "$images/initrd.img" "$images/system.disk" "$work/images/"
 rm -rf "$work/base"
+prepare=$(field 'prepare // empty')
+[ -z "$prepare" ] || sh "$work/src/$prepare" "$work/images"
 
 payload="$work/payload"
 sh "$work/src/$(field script)" "$work/images" "$payload"

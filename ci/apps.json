@@ -1,5 +1,31 @@
 [
   {
+    "id": "dev.sinty.android",
+    "name": "Android",
+    "repo": "sinty-android",
+    "commit": "524f204380c6dc40c639328590e9d798b95507fe",
+    "arches": [
+      "amd64"
+    ],
+    "guest": {
+      "version": "24.0",
+      "image": "Images/amd64/main",
+      "state_schema": 1,
+      "prepare": "guest/lineage/refresh.sh",
+      "script": "guest/lineage/payload.sh",
+      "os": "9acc642b562b1b8eb4cca041a096babfc6513930",
+      "base": {
+        "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.android-2/dev.sinty.android-2.sxi",
+        "sha256": "7daa3cb4283bfab2afaca1d703963fe4fbc2746f17ea13cd3ecf0dd5643033b4",
+        "images": "share/singularity/machines/android"
+      },
+      "linux": {
+        "version": "7.3.5",
+        "sha256": "8f293f83d54f0b7b9be56863ebc5e4ea79d73e530b4ae55c572be97ef39f0990"
+      }
+    }
+  },
+  {
     "id": "dev.sinty.atelier",
     "name": "Atelier",
     "repo": "singularity-atelier",
