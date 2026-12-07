@@ -26,6 +26,7 @@ fetch os "$(field os)" "$work/os"
 
 download "$(field base.url)" "$work/base.sxi" "$(field base.sha256)"
 fsck.erofs --extract="$work/base" "$work/base.sxi" >/dev/null
+chmod -R u+w "$work/base"
 rm "$work/base.sxi"
 images="$work/base/$(field base.images)"
 
