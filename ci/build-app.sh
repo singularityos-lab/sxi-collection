@@ -34,6 +34,7 @@ done < <(jq -r '.subprojects[]? | "\(.repo) \(.commit)"' <<<"$app")
 
 export PATH="$host/bin:$PATH"
 export STAGING_DIR="$sysroot"
+export VETRO_GIR_PATH="$sysroot/usr/share/gir-1.0"
 gir="$sysroot/usr/share/gir-1.0/Rsvg-2.0.gir"
 vapi="$sysroot/usr/share/vala/vapi"
 if [ -f "$gir" ] && [ ! -f "$vapi/librsvg-2.0.vapi" ]; then
@@ -47,6 +48,10 @@ meson setup "$work/build" "$work/src" \
   "-Dc_link_args=-Wl,-rpath,$prefix/lib" "${options[@]}"
 ninja -C "$work/build"
 DESTDIR="$work/stage" meson install -C "$work/build" --no-rebuild --skip-subprojects
+if grep -rlaF 'parent="GtkSingularity' "$work/stage" >/dev/null; then
+  echo "a UI template names a parent type that does not exist"
+  exit 1
+fi
 
 payload="$work/stage$prefix"
 rm -rf "$payload/include" "$payload/lib/pkgconfig" "$payload/share/vala" "$payload/share/locale"
