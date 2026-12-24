@@ -2,7 +2,7 @@
   "build": "26A205",
   "repository": "singularityos-lab/os",
   "release": "sdk-26A205",
-  "sxi": "71c7d02539a40b32762541348f760c188fb2b62b",
+  "sxi": "a9183530b5382f27dac7a5a3e518c724fb89705d",
   "root": "a1d41aaa525fb3634623f8d4bd08b0759f58af2e",
   "arches": {
     "amd64": {

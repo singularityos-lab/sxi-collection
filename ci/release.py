@@ -39,11 +39,21 @@ def arches(app: dict) -> list[str]:
 
 
 def kind(app: dict) -> str:
+    if "foundation" in app:
+        return "prebuilt"
     return "guest" if "guest" in app else "meson"
 
 
+def with_framework(apps: list[dict]) -> list[dict]:
+    """Adds the libraries that the chosen Foundation applications share."""
+    if not any("foundation" in app for app in apps):
+        return apps
+    framework = load(HERE / "payloads.json")["framework"]
+    return [{**framework, "arches": ["amd64"], "foundation": {}}, *apps]
+
+
 def matrix(args: argparse.Namespace) -> None:
-    apps = wanted(args.apps)
+    apps = with_framework(wanted(args.apps))
     include = [
         {"id": app["id"], "arch": arch, "kind": kind(app)} for app in apps for arch in arches(app)
     ]
@@ -65,7 +75,8 @@ def select(args: argparse.Namespace) -> None:
         )
 
     results = []
-    for app in wanted(args.apps):
+    framework: Path | None = None
+    for app in with_framework(wanted(args.apps)):
         for arch in arches(app):
             built = args.built / f"payload-{app['id']}-{arch}"
             result = {"id": app["id"], "name": app["name"], "repo": app["repo"],
@@ -73,6 +84,10 @@ def select(args: argparse.Namespace) -> None:
             if "guest" in app:
                 result["image"] = app["guest"]["image"]
                 result["state_schema"] = app["guest"]["state_schema"]
+                if "min_os" in app["guest"]:
+                    result["min_os"] = app["guest"]["min_os"]
+            if "foundation" in app:
+                result["min_os"] = load(HERE / "payloads.json")["min_os"]
             results.append(result)
             if not (built / "payload.tar").is_file():
                 continue
@@ -80,11 +95,23 @@ def select(args: argparse.Namespace) -> None:
             payload.mkdir(parents=True)
             with tarfile.open(built / "payload.tar") as archive:
                 archive.extractall(payload, filter="data")
-            version = load(built / "info.json")["version"]
+            info = load(built / "info.json")
+            version = info["version"]
             if not VERSION.match(version):
                 raise SystemExit(f"{app['id']}: invalid version {version!r}")
             result["version"] = version
-            result.update(gate.check(payload, *references[arch]))
+            if "categories" in app:
+                result["categories"] = app["categories"]
+                result["image"] = info["image"]
+                framework = payload
+            if "foundation" in app:
+                required = (payload / "share/sxi/requires").read_text().split() if payload != framework else []
+                if payload != framework and required != [load(HERE / "payloads.json")["framework"]["id"]]:
+                    raise SystemExit(f"{app['id']}: built against other shared libraries: {required}")
+                shared = framework if payload != framework else None
+                result.update(gate.check(payload, references[arch][0], None, shared))
+            else:
+                result.update(gate.check(payload, *references[arch]))
 
     (args.work / "selection.json").write_text(json.dumps(results, indent=2) + "\n")
     print("| Application | Arch | Result | Missing |")
@@ -107,7 +134,9 @@ def run(*command, output: Path | None = None) -> None:
 
 
 def sign(args: argparse.Namespace) -> None:
-    index = args.collection / "index.json"
+    index = args.collection / "index2.json"
+    if not index.is_file():
+        index = args.collection / "index.json"
     highest: dict[str, int] = {}
     for app in load(index)["apps"]:
         highest[app["id"]] = max((r["sequence"] for r in app["releases"]), default=0)
@@ -117,7 +146,7 @@ def sign(args: argparse.Namespace) -> None:
             highest[app_id] = max(highest[app_id], int(sequence))
 
     args.out.mkdir(parents=True)
-    signed_index = args.out / "index.json"
+    signed_index = args.work / "index.json"
     shutil.copyfile(index, signed_index)
     released = []
     for result in load(args.work / "selection.json"):
@@ -130,7 +159,7 @@ def sign(args: argparse.Namespace) -> None:
         else:
             names = sorted(path.name for path in (payload / "bin").iterdir())
             image_path = "bin/" + (result["repo"] if result["repo"] in names else names[0])
-        sequence = highest[app_id] + 1
+        sequence = highest.get(app_id, 0) + 1
         highest[app_id] = sequence
         base = f"{app_id}-{sequence}"
         spec = args.work / f"{base}.spec.json"
@@ -151,8 +180,13 @@ def sign(args: argparse.Namespace) -> None:
         run("chmod", "-R", "u+w", bundle)
         shutil.rmtree(bundle)
         url = f"https://github.com/{REPOSITORY}/releases/download/{base}/{base}.sxi"
+        options = []
+        if "min_os" in result:
+            options += ["-min-os", result["min_os"]]
+        if "categories" in result:
+            options += ["-name", result["name"], "-categories", ",".join(result["categories"])]
         run(args.sxi, "index", "add", "-index", signed_index, "-arch", arch,
-            "-pack", packed, "-url", url)
+            "-pack", packed, "-url", url, *options)
         icon = payload / "share/icons/hicolor/scalable/apps" / f"{app_id}.svg"
         if icon.is_file():
             (args.out / "icons").mkdir(exist_ok=True)
@@ -162,7 +196,7 @@ def sign(args: argparse.Namespace) -> None:
 
     if not released:
         raise SystemExit("no compatible release to sign")
-    run(args.sxi, "index", "sign", "-index", signed_index,
+    run(args.sxi, "index", "sign", "-index", signed_index, "-o", args.out,
         "-key", args.key, "-certs", args.certs, "-root", args.root)
     (args.out / "releases.json").write_text(json.dumps(released, indent=2) + "\n")
     print(f"[singularity] {len(released)} releases signed")

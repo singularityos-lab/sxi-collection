@@ -29,55 +29,114 @@
     "id": "dev.sinty.atelier",
     "name": "Atelier",
     "repo": "singularity-atelier",
-    "commit": "fd003cb0f58426332addc6a52d3b897ac06d0681"
+    "commit": "baee4e6560dd0419b7e4980644819640f4bd241f",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-atelier",
+      "foundation_plugin": "atelier-cut-list"
+    }
   },
   {
     "id": "dev.sinty.authenticator",
     "name": "Authenticator",
     "repo": "singularity-authenticator",
-    "commit": "680b81eaf28eb568425516f4f19d702bf5ec4837"
+    "commit": "97b901d0eaff115df83acb5a875c4a27d8c16e5c",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-authenticator"
+    }
   },
   {
     "id": "dev.sinty.browser",
     "name": "Browser",
     "repo": "singularity-browser",
-    "commit": "bf9ce880016683650969a0f08038ab5c14298d1d"
+    "commit": "57b552c7c42efe10116918ff43a4dbabcf0e06d9",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-browser",
+      "foundation_mcp": "singularity-browser-mcp"
+    }
   },
   {
     "id": "dev.sinty.connections",
     "name": "Connections",
     "repo": "singularity-connections",
-    "commit": "4431c7ab44ab6c194eacc0ceefb953be61fe376d"
+    "commit": "8000039b4731a1cb43617e11dc50f9c2b2ba681d",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-connections"
+    }
   },
   {
     "id": "dev.sinty.contacts",
     "name": "Contacts",
     "repo": "singularity-contacts",
-    "commit": "ba69743b978b37c25ded2a95cc90599a77c5fb74"
+    "commit": "9fef020862b088b33f6490ffc160595c9b141a03",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-contacts",
+      "foundation_widget": "widget-module"
+    }
   },
   {
     "id": "dev.sinty.database",
     "name": "Database",
     "repo": "singularity-database",
-    "commit": "56a32001992088497580e6ee9b3df67ade1ab02e"
+    "commit": "4c7baa49bb99887500e27fc83871cc554dc0e33f",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-database"
+    }
   },
   {
     "id": "dev.sinty.draw",
     "name": "Draw",
     "repo": "singularity-draw",
-    "commit": "530922b6256af761ed148eff8eb164e3bfdfa6cd"
+    "commit": "e8d573ba5238d4d91dd0b301aca9b3598886e6d3",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-draw"
+    }
   },
   {
     "id": "dev.sinty.drivewriter",
     "name": "Drive Writer",
     "repo": "singularity-drivewriter",
-    "commit": "3dc566717b53fae13617d652c2b79a9b9627931b"
+    "commit": "01b14ed09cbd8c8fd9a08235a820a8d417b60f1a",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-drivewriter"
+    }
   },
   {
     "id": "dev.sinty.fediverse",
     "name": "Fediverse",
     "repo": "singularity-fediverse",
-    "commit": "07e96e8c184525df533729c881320b0c44ef3b5b"
+    "commit": "6cba2858e3b7c06a8495752888069a787123f512",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-fediverse",
+      "foundation_widget": "widget",
+      "foundation_plugin": "plugin"
+    }
   },
   {
     "id": "dev.sinty.formula",
@@ -89,29 +148,41 @@
     "id": "dev.sinty.git",
     "name": "Git",
     "repo": "singularity-git",
-    "commit": "158ea975b438ebff0fe14ab9882f3af4100cd765"
+    "commit": "66178bb3a2a844092572d085f2e7b4cbbdca795d",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-git",
+      "foundation_widget": "widget"
+    }
   },
   {
     "id": "dev.sinty.keyframe",
     "name": "Keyframe",
     "repo": "singularity-keyframe",
-    "commit": "e57a3376a5859c0768df14e2f1a207660ca45b9b",
-    "subprojects": [
-      {
-        "repo": "libsingularity",
-        "commit": "c7419766d06e1505a38c9762aa575a9a715abe36"
-      },
-      {
-        "repo": "singularity-draw",
-        "commit": "f54501e068273d3625abb8f86e50efb468f66696"
-      }
-    ]
+    "commit": "8f5d4b9e2370e4ed2ed8460fb4198558d6e96e67",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-keyframe",
+      "foundation_render_binary": "singularity-keyframe-render",
+      "foundation_chromatic": "chromatic",
+      "foundation_stream": "stream"
+    }
   },
   {
     "id": "dev.sinty.ledstudio",
     "name": "LED Studio",
     "repo": "singularity-ledstudio",
-    "commit": "ba10936cb3dc47923a9d995483dfb511c53f157a"
+    "commit": "86476db837176ef01886ecefd8d83adda47293fa",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-ledstudio"
+    }
   },
   {
     "id": "dev.sinty.lettere",
@@ -123,37 +194,75 @@
     "id": "dev.sinty.machines",
     "name": "Machines",
     "repo": "singularity-machines",
-    "commit": "a99ce4b9ef46d2819d218cc724020b9c30604d10"
+    "commit": "7354df2c5b462b33cb18b1bf2962933a5b0e1104",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-machines"
+    }
   },
   {
     "id": "dev.sinty.maps",
     "name": "Maps",
     "repo": "singularity-maps",
-    "commit": "4f2baf557d6f96ecc3f64ee5ec8e64c478cfdd9e"
+    "commit": "ec2ca34dfee6d77cfcf2e6cd86d89e886cc67bf2",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-maps"
+    }
   },
   {
     "id": "dev.sinty.messages",
     "name": "Messages",
     "repo": "singularity-messages",
-    "commit": "057e66693b3f442a011e00e269188fb351a7e2e6"
+    "commit": "f627d5e091060e906b2033c5691a30f096ca1c83",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-messages"
+    }
   },
   {
     "id": "dev.sinty.montage",
     "name": "Montage",
     "repo": "singularity-montage",
-    "commit": "377d5d1de200b8de3cff5d55e3d2a37ded606766"
+    "commit": "95bda8341340b89fd6d10864d29f9b3caff51e07",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-montage"
+    }
   },
   {
     "id": "dev.sinty.music",
     "name": "Music",
     "repo": "singularity-music",
-    "commit": "00ae8d511750379714bc4fd79da48b6a713b8c53"
+    "commit": "64366da43f3517a20e94a918746f9bebcecfeb6c",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-music",
+      "foundation_widget": "widget"
+    }
   },
   {
     "id": "dev.sinty.news",
     "name": "News",
     "repo": "singularity-news",
-    "commit": "d5a658a29336969147889f16362e82abe8bad48a"
+    "commit": "37f40726b316a561612a074ce692b3d70a9a5db3",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-news",
+      "foundation_widget": "widget"
+    }
   },
   {
     "id": "dev.sinty.notes",
@@ -165,13 +274,25 @@
     "id": "dev.sinty.passwords",
     "name": "Passwords",
     "repo": "singularity-passwords",
-    "commit": "ea8cccd73f7ea626c01d41d9611216e1fc3048a5"
+    "commit": "beb1a94333d6db8d64feaa4569e9817740cd2515",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-passwords"
+    }
   },
   {
     "id": "dev.sinty.phone",
     "name": "Phone",
     "repo": "singularity-phone",
-    "commit": "7161e89b44f338df721161471679a5c290d42029"
+    "commit": "9e93ab8f4912cb8329caecd8ebc52d5f86789a93",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-phone"
+    }
   },
   {
     "id": "dev.sinty.photos",
@@ -183,25 +304,40 @@
     "id": "dev.sinty.podcasts",
     "name": "Podcasts",
     "repo": "singularity-podcasts",
-    "commit": "c78e240681ed09687094cb4ca227cba3c28375da"
+    "commit": "3ecf26ab2d8ce76491990d2f53551f0136d04bba",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-podcasts",
+      "foundation_widget": "widget"
+    }
   },
   {
     "id": "dev.sinty.publish",
     "name": "Publish",
     "repo": "singularity-publish",
-    "commit": "e4dd3ec6d512ef90b106f8faa8293826daca142c",
-    "subprojects": [
-      {
-        "repo": "libsingularity",
-        "commit": "c7419766d06e1505a38c9762aa575a9a715abe36"
-      }
-    ]
+    "commit": "e84ad483adab203754da0a49e9a5a810892a7ce2",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-publish",
+      "foundation_tool_binary": "publish-tool"
+    }
   },
   {
     "id": "dev.sinty.radio",
     "name": "Radio",
     "repo": "singularity-radio",
-    "commit": "6c20734660d0f7f0aa7ca227af7d3f0f17efa0f3"
+    "commit": "4097d00348c0775bdbed9cadcb5b2cdac9c0ff88",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-radio",
+      "foundation_widget": "widget"
+    }
   },
   {
     "id": "dev.sinty.reader",
@@ -219,59 +355,104 @@
     "id": "dev.sinty.slides",
     "name": "Slides",
     "repo": "singularity-slides",
-    "commit": "7142e1e5fe77e43c1a5b668897b82033db32c1c8"
+    "commit": "c8988106060b036b864e27e475d6108f013707ad",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-slides"
+    }
   },
   {
     "id": "dev.sinty.spreadsheet",
     "name": "Spreadsheet",
     "repo": "singularity-spreadsheet",
-    "commit": "16269000f4e8c58efa632512b98dd5677eafceeb"
+    "commit": "fc9a90ed2f3deee459075b5442a18ed3fedada23",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-spreadsheet",
+      "foundation_widget": "widget"
+    }
   },
   {
     "id": "dev.sinty.tasks",
     "name": "Tasks",
     "repo": "singularity-tasks",
-    "commit": "dcb1836d494eccd6a34f16d851b32b087a1b59a2"
+    "commit": "f8888979462f715ee2ea41e97560f00eb06b46bd",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-tasks",
+      "foundation_widget": "widget",
+      "foundation_badge": "plugin"
+    }
   },
   {
     "id": "dev.sinty.translate",
     "name": "Translate",
     "repo": "singularity-translate",
-    "commit": "af73435c214cfcb39783d630d7fe52273b54ad26"
+    "commit": "e75a4935edd23b11a11a028a63f66fa6922d322b",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-translate",
+      "foundation_service": "singularity-translate-service",
+      "foundation_widget": "widget",
+      "foundation_tile": "plugin"
+    }
   },
   {
     "id": "dev.sinty.vector",
     "name": "Vector",
     "repo": "singularity-vector",
-    "commit": "fb1dff59200d2585c07ea1cf5b4d295ec907751c",
-    "subprojects": [
-      {
-        "repo": "libsingularity",
-        "commit": "c7419766d06e1505a38c9762aa575a9a715abe36"
-      },
-      {
-        "repo": "singularity-draw",
-        "commit": "f54501e068273d3625abb8f86e50efb468f66696"
-      }
-    ]
+    "commit": "850b56fe654bc1733ee7b0bf16d04c93a4d507b4",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-vector"
+    }
   },
   {
     "id": "dev.sinty.videos",
     "name": "Videos",
     "repo": "singularity-videos",
-    "commit": "8716914066f83a0c35fac6d0cef7ae4fca476845"
+    "commit": "88ae8db767f4c2be0b30aeed848a2bf683ebc5d7",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-videos",
+      "foundation_videos_recent": "videos-recent"
+    }
   },
   {
     "id": "dev.sinty.voice",
     "name": "Recorder",
     "repo": "singularity-voice",
-    "commit": "e76c3867f9b9e2e02c630eeee8d3a4b9d1ed8215"
+    "commit": "5623d5217c546a7856486877c21570a69d30d94a",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-voice"
+    }
   },
   {
     "id": "dev.sinty.wave",
     "name": "Wave",
     "repo": "singularity-wave",
-    "commit": "78a339f7d1eb5211f02fa10946a4673315aab750"
+    "commit": "7a375c0af7fc64c070ebaa8a0c8ea885c7af9355",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-wave"
+    }
   },
   {
     "id": "dev.sinty.write",

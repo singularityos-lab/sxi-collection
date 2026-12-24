@@ -1,0 +1,47 @@
+{
+  "release": "payloads-26A231",
+  "min_os": "26A231",
+  "framework": {
+    "id": "dev.sinty.toolkit.9285037422b6",
+    "name": "Singularity Toolkit",
+    "repo": "libsinty",
+    "commit": "1928417b25382a9ebb8054a995adea01b92c6e73",
+    "categories": [
+      "Framework"
+    ]
+  },
+  "sha256": {
+    "dev.sinty.atelier": "d87a44575eedccfdb411bd9fe29ff5e7295dfb7b62f01a40492f6544cfbbaace",
+    "dev.sinty.authenticator": "ef5911ec427197f31513af9b0019d06b7aa2d1df66d5442cb01d33a3049fa499",
+    "dev.sinty.browser": "1a00ea87a00b0acbbdd50d9d49875e4e4e900500bb43357614fd9349136e80f1",
+    "dev.sinty.connections": "ad2bf970a74317fc1369c01d819fa0120dd7b522cec4ca09b6046824847b831c",
+    "dev.sinty.contacts": "5e3f028db9c264bd984469db9e823bf3247c5b7747ef2604592e6eda28e00990",
+    "dev.sinty.database": "0369f1f8399eaa8a2e2015db69e253809b1ee7e4af074ac9bb4a0fdb04613b20",
+    "dev.sinty.draw": "4ffb00f73135df818ad455e68d5fe04c4437c03a03ce8f4e3ec774b5d66c3ac2",
+    "dev.sinty.drivewriter": "e0e164efbb2236c7f5b265cbc900d8ecfeab31bc019b6f0d6a7475e0650ea73e",
+    "dev.sinty.fediverse": "51bc9368c6024ce2de1b770dfb5f4c2f9a6d79a2232c5f23261587c36e8a63e4",
+    "dev.sinty.git": "b5cdd881d3ef5e7c7c403818184e89bb4426d08ebbc6a6d81c2fa115317b3d05",
+    "dev.sinty.keyframe": "dc910f9af9696cf93c4da21751e127788b83538ce80c53d2eab7a042ea299104",
+    "dev.sinty.ledstudio": "7747a3e5de799b34008387b12f27465d2347f7368ba2f73724152cd2ed028047",
+    "dev.sinty.machines": "46436ab38b7c2b170cd4df5710276a309179b59cb9e5cd9d59cee52a2c26a814",
+    "dev.sinty.maps": "80caf8affdf871da8e6deb4fb60c309ba9b8498d21287d5bb1278ba043a5c9c3",
+    "dev.sinty.messages": "188b1f1441fca47f57990761d11210b4828653cb822a0bae143f119f356f8d57",
+    "dev.sinty.montage": "124d64353676d1136dfbfd7929aa8fa4e8caea6064733d8ec513f3ee233d35bd",
+    "dev.sinty.music": "3ccfa4273957af52b5aab511845eaf839e42695db07a2e12974c0df79e7278ad",
+    "dev.sinty.news": "ed450698210b7e48285258657ad47dd1d7d0f692f7a1f6e09b748a956b6841eb",
+    "dev.sinty.passwords": "ca8f7b382cb0c0e35e59dbcc4463664fe09988c90d19127987e8527e81f787c1",
+    "dev.sinty.phone": "cc2d1294bc01edb94ce0f438c449ce9aa3577cf321b17b247fee5fef1ae4e38b",
+    "dev.sinty.podcasts": "2ee593aab202f21b4275a774d7c2a0ee280ea7364dbfc534b9f53de34f127175",
+    "dev.sinty.publish": "6e351a933c2b836b1858c4af9a62ac216f1d5df5a97b770e316ec09777ad772b",
+    "dev.sinty.radio": "d0ce8a1aa9eb267681c79e4d80144f6036dd156ee6c938a7b0cf40d1e80f6882",
+    "dev.sinty.slides": "cb9edde4a2cc5b7d75b65903fdb7544c4ededa597b79b346f71a6c2919600759",
+    "dev.sinty.spreadsheet": "f443e849888e77ad02bbbdb77ff3de36f2cd566520b3d02c5189fe1ebad2da2a",
+    "dev.sinty.tasks": "dc34452e92b86218b18833c66b9357215974ae8e49d8046f1f89214cb510ef69",
+    "dev.sinty.toolkit.9285037422b6": "a69bab552c6430f17cc104567b36bbcf2e1b673823befe29301f390bc26cbf62",
+    "dev.sinty.translate": "25b1249a4a0582ede26162215e771e99502ad5c2c8f49ba6f6aa673aaeaee5fc",
+    "dev.sinty.vector": "2e2c53ba32b7409048cf9ef17426d691080cc0526e4a503ea232573bfd57e133",
+    "dev.sinty.videos": "1d4d881442f4e109f22b2c04b009c2e045f4ef9549490016c6b644a01c279bae",
+    "dev.sinty.voice": "55728dccafd78454a556060aeda6792adbd0bb6f9c4adebb307608d7ba65a43d",
+    "dev.sinty.wave": "a57f04ba1d8541e6d82733c4f7a4e39a4e48159885dae669483aa1047206a8ae"
+  }
+}

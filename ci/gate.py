@@ -86,7 +86,7 @@ class Stable:
         return True
 
 
-def check(payload: Path, abi: dict, stable: Stable) -> dict:
+def libraries(payload: Path) -> dict[str, tuple[set[str], set[str], list[str]]]:
     own: dict[str, tuple[set[str], set[str], list[str]]] = {}
     for base, _, names in os.walk(payload):
         for name in names:
@@ -97,12 +97,25 @@ def check(payload: Path, abi: dict, stable: Stable) -> dict:
                 if stream.read(4) != b"\x7fELF":
                     continue
             own[str(path.relative_to(payload))] = dynamic(path.read_bytes())
+    return own
 
-    bundled = {posixpath.basename(path): own[path][2] for path in own}
+
+def check(payload: Path, abi: dict, stable: Stable | None, shared: Path | None = None) -> dict:
+    """Checks the imports of a payload.
+
+    Without a stable system the release is only offered to newer systems, so
+    the SDK decides alone. A shared payload is a framework the application
+    requires.
+    """
+    own = libraries(payload)
+    framework = libraries(shared) if shared else {}
+    bundled = {posixpath.basename(path): entry[2] for path, entry in {**framework, **own}.items()}
     for path in payload.rglob("*.so*"):
         real = posixpath.basename(os.path.realpath(path))
         bundled.setdefault(path.name, bundled.get(real, []))
-    bundled_exports = set().union(*(exports for _, exports, _ in own.values()))
+    bundled_exports = set().union(
+        *(exports for _, exports, _ in [*own.values(), *framework.values()])
+    )
 
     broken: set[str] = set()
     absent: set[str] = set()
@@ -113,6 +126,8 @@ def check(payload: Path, abi: dict, stable: Stable) -> dict:
             for other, (_, _, host_needed) in own.items():
                 if other.startswith("bin/"):
                     pending += host_needed
+        asked = set(pending)
+        missing: list[str] = []
         seen: set[str] = set()
         for name in pending:
             if name in seen:
@@ -120,22 +135,25 @@ def check(payload: Path, abi: dict, stable: Stable) -> dict:
             seen.add(name)
             if name in bundled:
                 pending.extend(bundled[name])
+                asked.update(bundled[name])
                 continue
             key = abi["names"].get(name)
             if key is None:
-                broken.add(f"{path}: {name}")
+                missing.append(name)
                 continue
             loaded[name] = abi["files"][key]
             pending.extend(loaded[name]["needed"])
+        # A library of the system finds its private libraries by itself.
+        broken.update(f"{path}: {name}" for name in missing if name in asked)
         for name in needed:
-            if name in loaded and stable.find(name) is None:
+            if stable and name in loaded and stable.find(name) is None:
                 absent.add(name)
         exporters = {name: set(library["exports"]) for name, library in loaded.items()}
         for symbol in imports - bundled_exports:
             providers = [name for name, exports in exporters.items() if symbol in exports]
             if not providers:
                 broken.add(f"{path}: {symbol}")
-            elif all(stable.lacks(name, loaded[name], symbol) for name in providers):
+            elif stable and all(stable.lacks(name, loaded[name], symbol) for name in providers):
                 absent.add(symbol)
 
     status = "broken" if broken else "withheld" if absent else "compatible"

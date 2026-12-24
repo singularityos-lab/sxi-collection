@@ -110,13 +110,14 @@ jobs:
       - name: Build the application
         env:
           KIND: ${{ matrix.kind }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          if [ "$KIND" = guest ]; then
-            bash ci/build-guest.sh "$ID" "$ARCH" "$RUNNER_TEMP/out"
-          else
-            bash ci/build-app.sh "$ID" "$ARCH" "$RUNNER_TEMP/out"
-          fi
+          case "$KIND" in
+            guest) bash ci/build-guest.sh "$ID" "$ARCH" "$RUNNER_TEMP/out" ;;
+            prebuilt) bash ci/fetch-payload.sh "$ID" "$RUNNER_TEMP/out" ;;
+            *) bash ci/build-app.sh "$ID" "$ARCH" "$RUNNER_TEMP/out" ;;
+          esac
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: payload-${{ matrix.id }}-${{ matrix.arch }}
@@ -278,7 +279,7 @@ jobs:
         run: |
           set -euo pipefail
           git fetch -q --depth 1 origin "$BASE"
-          git diff --exit-code --quiet "$BASE" HEAD -- index.json index.json.cose index.certs
+          git diff --exit-code --quiet "$BASE" HEAD -- index.json index.json.cose index2.json index2.json.cose index.certs
       - name: Upload and check the images
         env:
           GH_TOKEN: ${{ github.token }}
@@ -301,10 +302,10 @@ jobs:
         run: |
           set -euo pipefail
           signed="$RUNNER_TEMP/signed"
-          cp "$signed/index.json" "$signed/index.json.cose" "$signed/index.certs" .
+          cp "$signed/index.json" "$signed/index.json.cose" "$signed/index2.json" "$signed/index2.json.cose" "$signed/index.certs" .
           if [ -d "$signed/icons" ]; then cp "$signed/icons/"*.svg icons/; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add index.json index.json.cose index.certs icons
+          git add index.json index.json.cose index2.json index2.json.cose index.certs icons
           git commit -q -m "feat: publish $(jq -r 'map(.id) | unique | "\(length) application\(if length == 1 then "" else "s" end)"' "$signed/releases.json")"
           git push -q origin HEAD:main
