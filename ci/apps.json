@@ -101,6 +101,18 @@
     }
   },
   {
+    "id": "dev.sinty.demo",
+    "name": "Singularity Demo",
+    "repo": "singularity-demo",
+    "commit": "d10b6e4bf374aec7d4dd48bb7ea6449e7d9fe768",
+    "arches": [
+      "amd64"
+    ],
+    "foundation": {
+      "foundation_binary": "singularity-demo"
+    }
+  },
+  {
     "id": "dev.sinty.draw",
     "name": "Draw",
     "repo": "singularity-draw",
