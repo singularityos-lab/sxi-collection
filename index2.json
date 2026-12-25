@@ -2,8 +2,8 @@
   "schema": 1,
   "root": "bff7101c7ac9d65c9e9bc4073c25b9db95b2bfedb89b76f180f6028417c766c1",
   "name": "Singularity Collection",
-  "sequence": 592,
-  "generated": "2026-12-25T05:55:40Z",
+  "sequence": 593,
+  "generated": "2026-12-25T12:46:33Z",
   "apps": [
     {
       "id": "dev.sinty.android",
@@ -1855,23 +1855,23 @@
       "releases": [
         {
           "version": "2026.12.24",
+          "sequence": 3,
+          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.toolkit.9285037422b6-3/dev.sinty.toolkit.9285037422b6-3.sxi",
+          "size": 45662208,
+          "sha256": "c284a6de23303cb74f5f5aef112bec518fd84bfa89facfc7c4ecbf4dda4d0f68",
+          "verity": "4c3aa9c1772b5f096750191bee02bccd43a039d2db85f9bfb14c4efb205d25e6",
+          "slot": "8de4ada72c269d2de1db5f093e10791ffa57635bad60dc724402385848e5bb0f",
+          "arch": "amd64",
+          "min_os": "26A231"
+        },
+        {
+          "version": "2026.12.24",
           "sequence": 2,
           "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.toolkit.9285037422b6-2/dev.sinty.toolkit.9285037422b6-2.sxi",
           "size": 45662208,
           "sha256": "c31d4a086ca42fd51aec760296576689dc9f36dc39d46adee0549580126cbb99",
           "verity": "74eaecf4bd3e301c86b264cf33e823be10800ac58fb432b2a99c25ecd99c44b1",
           "slot": "8bd6ff859e0cdcd9b649da4e657eafcbbecfc8120aa6fb8ac597c8a4b31cc3d2",
-          "arch": "amd64",
-          "min_os": "26A231"
-        },
-        {
-          "version": "2026.12.24",
-          "sequence": 1,
-          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.toolkit.9285037422b6-1/dev.sinty.toolkit.9285037422b6-1.sxi",
-          "size": 45662208,
-          "sha256": "227ec34fa5668eb4bdc3865c99af5f6b2c60c0e5df802e173c805cdaabe23579",
-          "verity": "c7cd945cc4e286399463d411ee735d0492e408b9e271cc7490cdb76a01aa7f22",
-          "slot": "d0b4d179247e7213954a743341e5156e31991d7c2f5f6ebfb6622048b8d645fe",
           "arch": "amd64",
           "min_os": "26A231"
         }
