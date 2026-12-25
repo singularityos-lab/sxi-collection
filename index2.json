@@ -2,8 +2,8 @@
   "schema": 1,
   "root": "bff7101c7ac9d65c9e9bc4073c25b9db95b2bfedb89b76f180f6028417c766c1",
   "name": "Singularity Collection",
-  "sequence": 585,
-  "generated": "2026-12-25T03:45:32Z",
+  "sequence": 592,
+  "generated": "2026-12-25T05:55:40Z",
   "apps": [
     {
       "id": "dev.sinty.android",
@@ -609,6 +609,17 @@
       "releases": [
         {
           "version": "0.1.0",
+          "sequence": 14,
+          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.formula-14/dev.sinty.formula-14.sxi",
+          "size": 12009472,
+          "sha256": "ffddd07496357409e330ebe642c50af097036aa67e22770669bcf12aa70f08d5",
+          "verity": "92f976b76e7b9078e6dcc380f5de4b465250e0d54b2b2899ac82ee3ad076e4ba",
+          "slot": "81919bbc09e2790b94c69176c09136435ce8cb2216e5fd2c4ecba43759245266",
+          "arch": "amd64",
+          "min_os": "26A231"
+        },
+        {
+          "version": "0.1.0",
           "sequence": 13,
           "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.formula-13/dev.sinty.formula-13.sxi",
           "size": 1167360,
@@ -636,16 +647,6 @@
           "verity": "aedb48f52d303fa2811cd3385de176f8d171690be5e5b50527d1835979741699",
           "slot": "f60634fa4179fc73a4a28d550775b0b2147462e0e463847ba00777df3b6899d4",
           "arch": "arm64"
-        },
-        {
-          "version": "0.1.0",
-          "sequence": 10,
-          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.formula-10/dev.sinty.formula-10.sxi",
-          "size": 1159168,
-          "sha256": "0e0fcf29bc7d22b5923f12d09276435501ea35562830a246e2f81eb4afdf7edb",
-          "verity": "81ae43963ba299660f90fb441e7e7eb96c2a8d76a20c2ba8e683cae7d3ace88c",
-          "slot": "3f1f5a3b07f8e52fa43c6372e1dcafc1cb92381fde47ab34fd0046e8be3a7a01",
-          "arch": "amd64"
         }
       ]
     },
@@ -830,6 +831,17 @@
       "releases": [
         {
           "version": "0.1.0",
+          "sequence": 19,
+          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.lettere-19/dev.sinty.lettere-19.sxi",
+          "size": 20238336,
+          "sha256": "172f99c48daabaa6ce8e6e4d57683c59bc2d436a09355fbd79b5e6a9ce8b6707",
+          "verity": "1686fc234e9c143e56489a67f7a7eeb5b22eed8b4f19f74bd410f83cf0fd7080",
+          "slot": "8cf2a172ffb0ff36a705da2cc4e7891d06cb54249de284c1507e73b064f559df",
+          "arch": "amd64",
+          "min_os": "26A231"
+        },
+        {
+          "version": "0.1.0",
           "sequence": 18,
           "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.lettere-18/dev.sinty.lettere-18.sxi",
           "size": 2355200,
@@ -857,16 +869,6 @@
           "verity": "ad884fd795358afc4d4db59cb24fdf7660bb13d8ebce71f9335bf64b2a60c6cf",
           "slot": "4a21bf83f1c03912d205873e01c457367ac347715bc63c29790acc6334890ea6",
           "arch": "arm64"
-        },
-        {
-          "version": "0.1.0",
-          "sequence": 15,
-          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.lettere-15/dev.sinty.lettere-15.sxi",
-          "size": 2375680,
-          "sha256": "aa269b3ee2adc23f51e6a18e025fc81e12ec3bc068b29a6a98b941f426efc6da",
-          "verity": "cc686f2d86e744520812010de3a34f218054abae5d927400d1363e2df15d558f",
-          "slot": "cef6962165db9dd77bf037a6cf95449d3aca05d1f214560e5e00e3bf90749c92",
-          "arch": "amd64"
         }
       ]
     },
@@ -1250,6 +1252,17 @@
       "releases": [
         {
           "version": "0.1.0",
+          "sequence": 19,
+          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.notes-19/dev.sinty.notes-19.sxi",
+          "size": 21086208,
+          "sha256": "af0792516b21454cb466b3d392bc7b2f9f2b1d0e16a1e51c4fe580145783191d",
+          "verity": "6fcdbf83820d316727362d31622de3c3eca74eda754928200508b677e1be14d9",
+          "slot": "a3534eb957571e8e92c59217539decfb58a641626ce941451b3bde3e84a1e947",
+          "arch": "amd64",
+          "min_os": "26A231"
+        },
+        {
+          "version": "0.1.0",
           "sequence": 18,
           "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.notes-18/dev.sinty.notes-18.sxi",
           "size": 4587520,
@@ -1277,16 +1290,6 @@
           "verity": "71d692c79f143a8e8442a743e211dc609e3416a86aab049553e3d1a8b2130137",
           "slot": "d4ce90eef6c5baf1a9f6b7e06574bf994547ff0d4fe684ef61cc37ac6d310f60",
           "arch": "arm64"
-        },
-        {
-          "version": "0.1.0",
-          "sequence": 15,
-          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.notes-15/dev.sinty.notes-15.sxi",
-          "size": 4579328,
-          "sha256": "1d44b53b51780f3a7bde862bfa9de47f4a77507d2346bf68d6eb25ee7eb533db",
-          "verity": "d64eedeb4c6962067ea584b3c0cb6790d96d483563bf932583f9ea9c72e63b13",
-          "slot": "234cbed8d48f4ee123fad0c841c34393fe175090910fed93dcbe049be56f73aa",
-          "arch": "amd64"
         }
       ]
     },
@@ -1414,6 +1417,17 @@
       "releases": [
         {
           "version": "0.1.0",
+          "sequence": 16,
+          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.photos-16/dev.sinty.photos-16.sxi",
+          "size": 24231936,
+          "sha256": "14894013e963bc07fe7d4587ec893de8621cd3806a9e9d701fe480f2a8ffa4ac",
+          "verity": "90f60fa361abf89401b38f40f7a6dd60a44ff14db3cb0cd6e9a03408184a7140",
+          "slot": "5e6da338591599d4944665669c61df54a07a485e05eb72b3bb2efc1207ea4c8f",
+          "arch": "amd64",
+          "min_os": "26A231"
+        },
+        {
+          "version": "0.1.0",
           "sequence": 15,
           "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.photos-15/dev.sinty.photos-15.sxi",
           "size": 2797568,
@@ -1441,16 +1455,6 @@
           "verity": "c697fccec8ac0ed82c4bad2733a5380ef836381dbc48e0ba273245747582cb59",
           "slot": "1c9fef6d4c9d462435c7d3e77070a4950bfaf2d8aaf26664ab4ac09a797b00be",
           "arch": "arm64"
-        },
-        {
-          "version": "0.1.0",
-          "sequence": 12,
-          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.photos-12/dev.sinty.photos-12.sxi",
-          "size": 2789376,
-          "sha256": "ad9ead655f656f8961f970199596b2b38167fee7888bcea9ba02ca3cd3832236",
-          "verity": "25c60b539b68b6e1873a8a44e0dd59c9b0583aa5f39375a5403815963a31a9dc",
-          "slot": "b6c0b700c764d9e2007a6ee311e1b11dde17eb6213669ecc4376b25828b6b59f",
-          "arch": "amd64"
         }
       ]
     },
@@ -1636,6 +1640,17 @@
       "releases": [
         {
           "version": "0.1.0",
+          "sequence": 17,
+          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.reader-17/dev.sinty.reader-17.sxi",
+          "size": 19582976,
+          "sha256": "90acec0734afee5fd463378b156abf887ed34dea14734a5cc9e49ce4a9c3c8fd",
+          "verity": "337af6dfd9cf94a012a58f5a29bb28eecdad94b112651b0da5d4b081f30b6728",
+          "slot": "241714e3a125b34ff6eba2779e8eaf579d4132fe91d529066c4b1eb02ae4a5c4",
+          "arch": "amd64",
+          "min_os": "26A231"
+        },
+        {
+          "version": "0.1.0",
           "sequence": 16,
           "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.reader-16/dev.sinty.reader-16.sxi",
           "size": 3452928,
@@ -1663,16 +1678,6 @@
           "verity": "4638e866bd6d7ac1ff19cac08c218a5ee2c1e1122fc29e4fe9a263aa25a90234",
           "slot": "1a07673a65e09bdce8e8640bc215c7e14f826bb674b557a49dd33187ffb3fad9",
           "arch": "arm64"
-        },
-        {
-          "version": "0.1.0",
-          "sequence": 13,
-          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.reader-13/dev.sinty.reader-13.sxi",
-          "size": 3411968,
-          "sha256": "30b0c295672a1ad6ce59db95e7da4ed5cc2e677bd4ae539ebc5c8029d52b2304",
-          "verity": "eb5549ed24922b81d978585df87023a836ad213ce0ebf23bbf5d0eb3030973c2",
-          "slot": "e3b62b0142bdcf8899561d1b75afccf2c779ba24543f1631c8972a77abe40080",
-          "arch": "amd64"
         }
       ]
     },
@@ -1848,6 +1853,17 @@
         "Framework"
       ],
       "releases": [
+        {
+          "version": "2026.12.24",
+          "sequence": 2,
+          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.toolkit.9285037422b6-2/dev.sinty.toolkit.9285037422b6-2.sxi",
+          "size": 45662208,
+          "sha256": "c31d4a086ca42fd51aec760296576689dc9f36dc39d46adee0549580126cbb99",
+          "verity": "74eaecf4bd3e301c86b264cf33e823be10800ac58fb432b2a99c25ecd99c44b1",
+          "slot": "8bd6ff859e0cdcd9b649da4e657eafcbbecfc8120aa6fb8ac597c8a4b31cc3d2",
+          "arch": "amd64",
+          "min_os": "26A231"
+        },
         {
           "version": "2026.12.24",
           "sequence": 1,
@@ -2152,6 +2168,17 @@
       "releases": [
         {
           "version": "0.1.0",
+          "sequence": 19,
+          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.write-19/dev.sinty.write-19.sxi",
+          "size": 23691264,
+          "sha256": "f65cd202e87a9e9b908b1eea0c9cb9326ab63d78158b9e91efb4331dc00b4aad",
+          "verity": "4c6c2f0439451cf891376be266592f42f9ad66a03fa5864bac6a58f8fdfe9186",
+          "slot": "1bbd29d320115a1caceaffb9ed63dd00ecf741184be591c15ac9e1a3e5a73dd1",
+          "arch": "amd64",
+          "min_os": "26A231"
+        },
+        {
+          "version": "0.1.0",
           "sequence": 18,
           "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.write-18/dev.sinty.write-18.sxi",
           "size": 2048000,
@@ -2179,16 +2206,6 @@
           "verity": "f88f08d6663308b3b553731b8156c9bca8e2bd65ba46bba51b391e4e51fa5e56",
           "slot": "162b88ef3b0baaf18dc1ea00157129a6182ce35537c834bf817f043dd7d61fa3",
           "arch": "arm64"
-        },
-        {
-          "version": "0.1.0",
-          "sequence": 15,
-          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.write-15/dev.sinty.write-15.sxi",
-          "size": 2039808,
-          "sha256": "26f75d37888bac4f00d48b4f98aa68b63d4d693c35406524ababbd45a87bc209",
-          "verity": "4be219bdeec4c9564b997016c5697976d2b2299f84594a774049879f75d69ac7",
-          "slot": "902577580119427a5b58c4937c704b4b8450d207c82888b2d979d3bd62d7bae3",
-          "arch": "amd64"
         }
       ]
     }
