@@ -3,7 +3,7 @@
     "id": "dev.sinty.android",
     "name": "Android",
     "repo": "sinty-android",
-    "commit": "cb43eeb1868eb0f53c725cfbb108177f82c3f2c9",
+    "commit": "21306c07528bbbd49feeb3c66f42d2263a73ade4",
     "arches": [
       "amd64"
     ],
