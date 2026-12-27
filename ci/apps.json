@@ -3,7 +3,7 @@
     "id": "dev.sinty.android",
     "name": "Android",
     "repo": "sinty-android",
-    "commit": "524f204380c6dc40c639328590e9d798b95507fe",
+    "commit": "73f8d2671836d6287e273c45e074af5813ae0187",
     "arches": [
       "amd64"
     ],
@@ -13,15 +13,15 @@
       "state_schema": 1,
       "prepare": "guest/lineage/refresh.sh",
       "script": "guest/lineage/payload.sh",
-      "os": "9acc642b562b1b8eb4cca041a096babfc6513930",
+      "os": "1cd2d95d8c039ed09ca9638dd7f4c34427d0d6c4",
       "base": {
-        "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.android-2/dev.sinty.android-2.sxi",
-        "sha256": "7daa3cb4283bfab2afaca1d703963fe4fbc2746f17ea13cd3ecf0dd5643033b4",
+        "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/android-base-5/dev.sinty.android-base-5.erofs",
+        "sha256": "91b651fd37bd26f692cb38b9929ca6f8c47e4403d02972a1b37eb350b1560b64",
         "images": "share/singularity/machines/android"
       },
       "linux": {
-        "version": "7.3.5",
-        "sha256": "8f293f83d54f0b7b9be56863ebc5e4ea79d73e530b4ae55c572be97ef39f0990"
+        "version": "7.3.11",
+        "sha256": "8113b22d40f3b971283e134e5c666b3ad7f3874d9c1e9bbc0356ca3ff6cfc65e"
       }
     }
   },
