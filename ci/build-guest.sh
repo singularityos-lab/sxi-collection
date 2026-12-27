@@ -40,8 +40,16 @@ rm -rf "$work/base"
 prepare=$(field 'prepare // empty')
 [ -z "$prepare" ] || sh "$work/src/$prepare" "$work/images"
 
+mkdir "$work/foundation"
+download "$(field foundation.url)" "$work/foundation.tar.gz" "$(field foundation.sha256)"
+tar -xzf "$work/foundation.tar.gz" --strip-components=1 -C "$work/foundation"
+launcher="$work/src/$(field launcher)"
+(cd "$launcher" && "$work/foundation/bin/foundation" build . --compiler "$work/foundation/bin/foundationc" </dev/null)
+launcher="$launcher/build/foundation/app"
+strip "$launcher"
+
 payload="$work/payload"
-sh "$work/src/$(field script)" "$work/images" "$payload"
+sh "$work/src/$(field script)" "$work/images" "$payload" "$launcher"
 rm -rf "$work/images"
 [ -x "$payload/$(field image)" ] || { echo "$id has no $arch entry point"; exit 1; }
 
