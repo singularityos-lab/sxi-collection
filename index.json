@@ -2,8 +2,8 @@
   "schema": 1,
   "root": "bff7101c7ac9d65c9e9bc4073c25b9db95b2bfedb89b76f180f6028417c766c1",
   "name": "Singularity Collection",
-  "sequence": 632,
-  "generated": "2026-12-26T22:16:46Z",
+  "sequence": 671,
+  "generated": "2026-12-27T13:59:54Z",
   "apps": [
     {
       "id": "dev.sinty.android",
@@ -266,16 +266,6 @@
           "verity": "21dde553893b10b712eb6380ef6028faaa3e06c04a7a6c8a11c5825ece46ec77",
           "slot": "a3ebb406a385f89fd370fd170a18b032f3a57937a2eaa8fc71bd069177ee018c",
           "arch": "arm64"
-        },
-        {
-          "version": "0.1.0",
-          "sequence": 3,
-          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.demo-3/dev.sinty.demo-3.sxi",
-          "size": 2052096,
-          "sha256": "872bec719f74b465f5747fd0522aeb568b50e8a8cf3e438f024b8f6d150da3ab",
-          "verity": "76e7a7d3b4cff15f3e48d707e8dfd411a0e08c0bdbb2bbf55728a57607d4fffb",
-          "slot": "9e4064360230b5ac10e2becc8a1b3b7a9bacb9af53b7802b5eeb80fcd45bef1b",
-          "arch": "amd64"
         },
         {
           "version": "0.1.0",
