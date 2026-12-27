@@ -92,7 +92,7 @@
     "id": "dev.sinty.database",
     "name": "Database",
     "repo": "singularity-database",
-    "commit": "51477dc1282fa61470525240aaf8a5f9af53ac52",
+    "commit": "9d1d570a4bc4b459da08105e90f59c404b11c109",
     "arches": [
       "amd64"
     ],
@@ -102,7 +102,7 @@
   },
   {
     "id": "dev.sinty.demo",
-    "name": "Singularity Demo",
+    "name": "Sinty Demo",
     "repo": "singularity-demo",
     "commit": "cce841bd981e955d691d4e30cfc487e9d768d0ef",
     "arches": [
@@ -206,7 +206,7 @@
     "id": "dev.sinty.lettere",
     "name": "Lettere",
     "repo": "singularity-lettere",
-    "commit": "0a67991ad961b50d8a4e2ead654495de6d478a0a",
+    "commit": "396481ce29c8d56d74cd06a242b3e457c30c6ff0",
     "arches": [
       "amd64"
     ],
@@ -411,7 +411,7 @@
     "id": "dev.sinty.spreadsheet",
     "name": "Spreadsheet",
     "repo": "singularity-spreadsheet",
-    "commit": "b1369f93adc402c55d15d5a94787cb229f29a86c",
+    "commit": "48d2556e873291fdb91ddae18337398c6ae280b1",
     "arches": [
       "amd64"
     ],
