@@ -2,8 +2,8 @@
   "schema": 1,
   "root": "bff7101c7ac9d65c9e9bc4073c25b9db95b2bfedb89b76f180f6028417c766c1",
   "name": "Singularity Collection",
-  "sequence": 712,
-  "generated": "2026-12-28T03:56:04Z",
+  "sequence": 714,
+  "generated": "2026-12-28T04:09:37Z",
   "apps": [
     {
       "id": "dev.sinty.android",
@@ -379,9 +379,9 @@
     },
     {
       "id": "dev.sinty.demo",
-      "name": "Singularity Demo",
-      "summary": "Every widget of the Singularity toolkit in one window",
-      "description": "A tour of the libsingularity widgets, styles and motion, useful to see what the toolkit offers and to try it while building apps.",
+      "name": "Sinty Demo",
+      "summary": "Every widget of the Sinty toolkit in one window",
+      "description": "A tour of the widgets, styles and motion of the Sinty toolkit, to see what it offers and to try it while building apps.",
       "icon": "https://raw.githubusercontent.com/singularityos-lab/sxi-collection/main/icons/dev.sinty.demo.svg",
       "categories": [
         "Development"
@@ -389,6 +389,17 @@
       "homepage": "https://github.com/singularityos-lab/singularity-demo",
       "license": "GPL-3.0",
       "releases": [
+        {
+          "version": "0.1.0",
+          "sequence": 8,
+          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.demo-8/dev.sinty.demo-8.sxi",
+          "size": 2850816,
+          "sha256": "2a2461f049a9a74033be20579a1180184fe45bf77b8149c0d1a0296778ad171a",
+          "verity": "438a7798ae56ca35c140768ce67042bda468c134f983a84b56561a375de33462",
+          "slot": "738f64fceb771a3aceebea00b7ad60187813d151d2938ba79421e2d76e9c9ebb",
+          "arch": "amd64",
+          "min_os": "27A236"
+        },
         {
           "version": "0.1.0",
           "sequence": 7,
@@ -399,17 +410,6 @@
           "slot": "fc737eddfdb3ece27445051d25a9f8e42a91cbb5cb4744e4db61738b4b8e3a03",
           "arch": "amd64",
           "min_os": "27A236"
-        },
-        {
-          "version": "0.1.0",
-          "sequence": 6,
-          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.demo-6/dev.sinty.demo-6.sxi",
-          "size": 2850816,
-          "sha256": "c01a38850a9cb8910b9e93e58c97b5a4763f2be2903f87cd02d789fa59eee510",
-          "verity": "b9bd8073a0e4bbd2f09c4e8eac6dcdd860bad89cd12185012423d44d627cd414",
-          "slot": "fdd6ce1f371e8f9f60491347141b8235832c60cb9e45b8719fb9fbfea22f1c79",
-          "arch": "amd64",
-          "min_os": "27A233"
         },
         {
           "version": "0.1.0",
@@ -1886,6 +1886,17 @@
         "Framework"
       ],
       "releases": [
+        {
+          "version": "2026.12.28",
+          "sequence": 2,
+          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.toolkit.5c53e6179c9b-2/dev.sinty.toolkit.5c53e6179c9b-2.sxi",
+          "size": 50651136,
+          "sha256": "86f8e3bac52f42ea04ad76201f1486959cb0521038be5abb744e2d159a72c606",
+          "verity": "64739e1f4c04f9ff558c385e800e226a3704ed655c8bd894b2540e1772100bfe",
+          "slot": "575797030ecf8eb1287fbb80dbfa241bc525573c7cddb9d16e7c2096fb97408d",
+          "arch": "amd64",
+          "min_os": "27A236"
+        },
         {
           "version": "2026.12.28",
           "sequence": 1,

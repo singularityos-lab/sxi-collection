@@ -2,8 +2,8 @@
   "schema": 1,
   "root": "bff7101c7ac9d65c9e9bc4073c25b9db95b2bfedb89b76f180f6028417c766c1",
   "name": "Singularity Collection",
-  "sequence": 712,
-  "generated": "2026-12-28T03:56:04Z",
+  "sequence": 714,
+  "generated": "2026-12-28T04:09:37Z",
   "apps": [
     {
       "id": "dev.sinty.android",
@@ -247,9 +247,9 @@
     },
     {
       "id": "dev.sinty.demo",
-      "name": "Singularity Demo",
-      "summary": "Every widget of the Singularity toolkit in one window",
-      "description": "A tour of the libsingularity widgets, styles and motion, useful to see what the toolkit offers and to try it while building apps.",
+      "name": "Sinty Demo",
+      "summary": "Every widget of the Sinty toolkit in one window",
+      "description": "A tour of the widgets, styles and motion of the Sinty toolkit, to see what it offers and to try it while building apps.",
       "icon": "https://raw.githubusercontent.com/singularityos-lab/sxi-collection/main/icons/dev.sinty.demo.svg",
       "categories": [
         "Development"
