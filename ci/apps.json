@@ -18,7 +18,7 @@
         "url": "https://github.com/mirkobrombin/foundation-lang/releases/download/v1.7.1/foundation-1.7.1-linux-x86_64.tar.gz",
         "sha256": "369d778f8d97f13f187d04d9bf757b8e9bc4e9f9a125de633c33e214e9e3e749"
       },
-      "os": "f8b504fd14063f655b2f50781351c34ee8c871f1",
+      "os": "712734e535c67db1d39fa63671dcfd2f4962a131",
       "base": {
         "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/android-base-5/dev.sinty.android-base-5.erofs",
         "sha256": "91b651fd37bd26f692cb38b9929ca6f8c47e4403d02972a1b37eb350b1560b64",
