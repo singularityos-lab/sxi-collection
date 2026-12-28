@@ -2,8 +2,8 @@
   "schema": 1,
   "root": "bff7101c7ac9d65c9e9bc4073c25b9db95b2bfedb89b76f180f6028417c766c1",
   "name": "Singularity Collection",
-  "sequence": 673,
-  "generated": "2026-12-28T00:44:55Z",
+  "sequence": 712,
+  "generated": "2026-12-28T03:56:04Z",
   "apps": [
     {
       "id": "dev.sinty.android",
