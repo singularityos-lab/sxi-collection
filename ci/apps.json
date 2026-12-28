@@ -108,6 +108,8 @@
   {
     "id": "dev.sinty.demo",
     "name": "Sinty Demo",
+    "summary": "Every widget of the Sinty toolkit in one window",
+    "description": "A tour of the widgets, styles and motion of the Sinty toolkit, to see what it offers and to try it while building apps.",
     "repo": "singularity-demo",
     "commit": "a958e2ddde50d26386e87645740a5d98b147db4e",
     "arches": [

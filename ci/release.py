@@ -81,6 +81,9 @@ def select(args: argparse.Namespace) -> None:
             built = args.built / f"payload-{app['id']}-{arch}"
             result = {"id": app["id"], "name": app["name"], "repo": app["repo"],
                       "commit": app["commit"], "arch": arch, "status": "failed"}
+            for field in ("summary", "description"):
+                if field in app:
+                    result[field] = app[field]
             if "guest" in app:
                 result["image"] = app["guest"]["image"]
                 result["state_schema"] = app["guest"]["state_schema"]
@@ -180,11 +183,14 @@ def sign(args: argparse.Namespace) -> None:
         run("chmod", "-R", "u+w", bundle)
         shutil.rmtree(bundle)
         url = f"https://github.com/{REPOSITORY}/releases/download/{base}/{base}.sxi"
-        options = []
+        options = ["-name", result["name"]]
+        for field in ("summary", "description"):
+            if field in result:
+                options += [f"-{field}", result[field]]
         if "min_os" in result:
             options += ["-min-os", result["min_os"]]
         if "categories" in result:
-            options += ["-name", result["name"], "-categories", ",".join(result["categories"])]
+            options += ["-categories", ",".join(result["categories"])]
         run(args.sxi, "index", "add", "-index", signed_index, "-arch", arch,
             "-pack", packed, "-url", url, *options)
         icon = payload / "share/icons/hicolor/scalable/apps" / f"{app_id}.svg"
