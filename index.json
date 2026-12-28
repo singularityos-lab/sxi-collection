@@ -2,8 +2,8 @@
   "schema": 1,
   "root": "bff7101c7ac9d65c9e9bc4073c25b9db95b2bfedb89b76f180f6028417c766c1",
   "name": "Singularity Collection",
-  "sequence": 672,
-  "generated": "2026-12-27T23:26:57Z",
+  "sequence": 673,
+  "generated": "2026-12-28T00:44:55Z",
   "apps": [
     {
       "id": "dev.sinty.android",
@@ -20,22 +20,22 @@
       "releases": [
         {
           "version": "24.0",
+          "sequence": 6,
+          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.android-6/dev.sinty.android-6.sxi",
+          "size": 1504555008,
+          "sha256": "70a0ffe9ca843c6685fd7412094d2bc978d5a9ece04c9ec435631ea7a0c70d25",
+          "verity": "2b101a6491f93bb105d62ae5fcd14c1cf8bab5e3b4c48c4a6c8e66fc54c8bbd7",
+          "slot": "4a06fa6629ef236e492231d34320748cef60c9f773a320f856bd8081a4aa064a",
+          "arch": "amd64"
+        },
+        {
+          "version": "24.0",
           "sequence": 5,
           "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.android-5/dev.sinty.android-5.sxi",
           "size": 1504555008,
           "sha256": "fb263797e521e2f1688c8c09a3adbbe92d3bb8293a57c805026a9a9cd034fc17",
           "verity": "8bbf7f37c96af940be972f3ebed9aa1d8076f4d72b95abf4c453ecca06de188f",
           "slot": "c60e780ba757b7689f8c932f7382ca48bdc692b97bddb5062b5a971532a63423",
-          "arch": "amd64"
-        },
-        {
-          "version": "24.0",
-          "sequence": 4,
-          "url": "https://github.com/singularityos-lab/sxi-collection/releases/download/dev.sinty.android-4/dev.sinty.android-4.sxi",
-          "size": 1503870976,
-          "sha256": "4b71e31480f6d864d5ad05564d704b890d66c0e60026c448f04c62797e5fff72",
-          "verity": "7b98b5ed8f7d5e41ba0d071889065d839fd90c8d16bfa860a9c4dec46ec592d2",
-          "slot": "9e98e314e886bf8e2da5cd71418e9d3abe1f7a33c1f621605babd89a464f5746",
           "arch": "amd64"
         }
       ]
