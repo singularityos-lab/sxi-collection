@@ -34,7 +34,7 @@
     "id": "dev.sinty.atelier",
     "name": "Atelier",
     "repo": "singularity-atelier",
-    "commit": "3b3ccaa3488af7ac3df7e3688b496eed4621fc9f",
+    "commit": "43bda2bb49702bddddd07807083c5b2424cf3cd8",
     "arches": [
       "amd64"
     ],
@@ -47,7 +47,7 @@
     "id": "dev.sinty.authenticator",
     "name": "Authenticator",
     "repo": "singularity-authenticator",
-    "commit": "03b83cda62aa73aab362353cca3cfb76603aaf41",
+    "commit": "d77c034d5de5787bd61806f310fd4ad6c60e6115",
     "arches": [
       "amd64"
     ],
@@ -59,7 +59,7 @@
     "id": "dev.sinty.browser",
     "name": "Browser",
     "repo": "singularity-browser",
-    "commit": "c9251fa96d808a7a5e2f3beb5aa8243a4825f539",
+    "commit": "a9210acbd3bf28e5e8762ac96558e37dcef3380d",
     "arches": [
       "amd64"
     ],
@@ -72,7 +72,7 @@
     "id": "dev.sinty.connections",
     "name": "Connections",
     "repo": "singularity-connections",
-    "commit": "3e3f008c74afba28365f0592b616075d136dcfeb",
+    "commit": "48cdcff824733a7418f7db73aa11bb18fce4f4b5",
     "arches": [
       "amd64"
     ],
@@ -84,7 +84,7 @@
     "id": "dev.sinty.contacts",
     "name": "Contacts",
     "repo": "singularity-contacts",
-    "commit": "3543c311aa349c8f3cd68aca31273e9df98087af",
+    "commit": "c8e84078ce3429db3ec8728f1a1ff706c6569831",
     "arches": [
       "amd64"
     ],
@@ -97,7 +97,7 @@
     "id": "dev.sinty.database",
     "name": "Database",
     "repo": "singularity-database",
-    "commit": "32ed392f0577ebc96e36c4b024ae041f5ec23ee2",
+    "commit": "0687a6d45165b235057d486a1d49c64eee6b8867",
     "arches": [
       "amd64"
     ],
@@ -111,7 +111,7 @@
     "summary": "Every widget of the Sinty toolkit in one window",
     "description": "A tour of the widgets, styles and motion of the Sinty toolkit, to see what it offers and to try it while building apps.",
     "repo": "singularity-demo",
-    "commit": "d79bee82c7e775caf2d9ce98d6e078870a755493",
+    "commit": "a423887d6c979d5fe434ab86d834ad017547507b",
     "arches": [
       "amd64"
     ],
@@ -123,7 +123,7 @@
     "id": "dev.sinty.draw",
     "name": "Draw",
     "repo": "singularity-draw",
-    "commit": "2a3a216019b9922efb057b5a12ecd8a7bc2a2c48",
+    "commit": "88797b1422914def251d4e71235043d87452f2f1",
     "arches": [
       "amd64"
     ],
@@ -135,7 +135,7 @@
     "id": "dev.sinty.drivewriter",
     "name": "Drive Writer",
     "repo": "singularity-drivewriter",
-    "commit": "9291060f8ec2875ac551e2813b3675e9dd2e8bae",
+    "commit": "b29e6dc48baac4a011dc529369eefd727ab1a3b5",
     "arches": [
       "amd64"
     ],
@@ -147,7 +147,7 @@
     "id": "dev.sinty.fediverse",
     "name": "Fediverse",
     "repo": "singularity-fediverse",
-    "commit": "31738fb271b6ef5a5bc01594896702a84172d199",
+    "commit": "efbc167660ebcf2db5d9528aef2c941379f7c92b",
     "arches": [
       "amd64"
     ],
@@ -161,7 +161,7 @@
     "id": "dev.sinty.formula",
     "name": "Formula",
     "repo": "singularity-formula",
-    "commit": "263cdb5ef6d983962389eda30aaf021f64fa6d2b",
+    "commit": "d047490456b93f639cb156b5075073d7c39ad017",
     "arches": [
       "amd64"
     ],
@@ -173,7 +173,7 @@
     "id": "dev.sinty.git",
     "name": "Git",
     "repo": "singularity-git",
-    "commit": "4b20464722c157e3563d621cb4c4f4e66c30b8e0",
+    "commit": "ba63c051791dcddc16566c9716df99ff0efbfacc",
     "arches": [
       "amd64"
     ],
@@ -186,7 +186,7 @@
     "id": "dev.sinty.keyframe",
     "name": "Keyframe",
     "repo": "singularity-keyframe",
-    "commit": "2cf44089f231c667dfcbd191d173853527e1aafd",
+    "commit": "c24f4d89fae735655802578ceaf47a7e89908496",
     "arches": [
       "amd64"
     ],
@@ -201,7 +201,7 @@
     "id": "dev.sinty.ledstudio",
     "name": "LED Studio",
     "repo": "singularity-ledstudio",
-    "commit": "3c32a1f607793883602cb3d08e6cadd5453bba41",
+    "commit": "e687c7a9447000ac0f66cb20715904344568289a",
     "arches": [
       "amd64"
     ],
@@ -213,7 +213,7 @@
     "id": "dev.sinty.lettere",
     "name": "Lettere",
     "repo": "singularity-lettere",
-    "commit": "00987592046aeae868ec1357833171ab1af8b016",
+    "commit": "c8a0c503daa9007e9c943629d56a8a90a2932d5a",
     "arches": [
       "amd64"
     ],
@@ -226,7 +226,7 @@
     "id": "dev.sinty.machines",
     "name": "Machines",
     "repo": "singularity-machines",
-    "commit": "49f72034d1e91d698632cd2d6188729b6cddc890",
+    "commit": "7846157fbd7159117ab83b9743f90307fa8f30e0",
     "arches": [
       "amd64"
     ],
@@ -238,7 +238,7 @@
     "id": "dev.sinty.maps",
     "name": "Maps",
     "repo": "singularity-maps",
-    "commit": "60d1eb669ae36fcfa0a754d77bd1e778dafb165f",
+    "commit": "d2fc193cf96bac4438a2516bc3cc632390e26720",
     "arches": [
       "amd64"
     ],
@@ -250,7 +250,7 @@
     "id": "dev.sinty.messages",
     "name": "Messages",
     "repo": "singularity-messages",
-    "commit": "b02ac4b7ab875d2030079aaa3247c21b5cd61288",
+    "commit": "3c0dd3e7e0d7fdea8c938e31bcde47abce03b233",
     "arches": [
       "amd64"
     ],
@@ -262,7 +262,7 @@
     "id": "dev.sinty.montage",
     "name": "Montage",
     "repo": "singularity-montage",
-    "commit": "56b919ad3aeac47bda7c2be0f15af186ed6adb2a",
+    "commit": "1ff8b8280240c74e3ec693c46bb0ccb7c83aaa33",
     "arches": [
       "amd64"
     ],
@@ -274,7 +274,7 @@
     "id": "dev.sinty.music",
     "name": "Music",
     "repo": "singularity-music",
-    "commit": "0445e1da03d1dd18af900b17d902babd6b0fe3b8",
+    "commit": "272ea5df408cff01fda06e0004497ffee8a15cae",
     "arches": [
       "amd64"
     ],
@@ -287,7 +287,7 @@
     "id": "dev.sinty.news",
     "name": "News",
     "repo": "singularity-news",
-    "commit": "ee135323581ce2eb324c4e780295fa50c9d03c41",
+    "commit": "e660cfb0e0a12514768dcb13b6e976f9c0c625d5",
     "arches": [
       "amd64"
     ],
@@ -300,7 +300,7 @@
     "id": "dev.sinty.notes",
     "name": "Notes",
     "repo": "singularity-notes",
-    "commit": "22e9368b0218f60a50e3a19398cc23f022ffa6c7",
+    "commit": "0591b92e0018d8d9130485e6cab28b212ae04bd7",
     "arches": [
       "amd64"
     ],
@@ -314,7 +314,7 @@
     "id": "dev.sinty.passwords",
     "name": "Passwords",
     "repo": "singularity-passwords",
-    "commit": "f33cdab2388c802eff0110145f3d4e1da87dd0b6",
+    "commit": "f7205ca922f90b38ca4fff439c852976ccdce110",
     "arches": [
       "amd64"
     ],
@@ -326,7 +326,7 @@
     "id": "dev.sinty.phone",
     "name": "Phone",
     "repo": "singularity-phone",
-    "commit": "2bc9f572b28a6d1a374840ad2f7bb8ec168f4149",
+    "commit": "d3b9e14ad61f8711729fe5f0394f7fc94e36901f",
     "arches": [
       "amd64"
     ],
@@ -338,7 +338,7 @@
     "id": "dev.sinty.photos",
     "name": "Photos",
     "repo": "singularity-photos",
-    "commit": "e786cfa7a4380ebedd8ce6e98aeb3bc02c682369",
+    "commit": "e8f5fed586981e10ecaf7dad7bb165e00192f3e6",
     "arches": [
       "amd64"
     ],
@@ -353,7 +353,7 @@
     "id": "dev.sinty.podcasts",
     "name": "Podcasts",
     "repo": "singularity-podcasts",
-    "commit": "bd6e7cc0fae4969e9af95ee12941496baa2d7fc4",
+    "commit": "c213f28ffe7bc9306cd769434ebf9d7dfac591ab",
     "arches": [
       "amd64"
     ],
@@ -366,7 +366,7 @@
     "id": "dev.sinty.publish",
     "name": "Publish",
     "repo": "singularity-publish",
-    "commit": "760d409f504288fdf3b7045db49857e458d1655a",
+    "commit": "cdf47f7763032cb0466064d6d6152c63e3422062",
     "arches": [
       "amd64"
     ],
@@ -379,7 +379,7 @@
     "id": "dev.sinty.radio",
     "name": "Radio",
     "repo": "singularity-radio",
-    "commit": "b70de54faf911b1f1c7e8935abc7aed3a82d20f8",
+    "commit": "390f2592f8dc459acf12ed8026bdc979a8c1f4b4",
     "arches": [
       "amd64"
     ],
@@ -392,7 +392,7 @@
     "id": "dev.sinty.reader",
     "name": "Reader",
     "repo": "singularity-reader",
-    "commit": "bef1a9a5b72b09fa912924ba9a2c0b6f080b4235",
+    "commit": "c4b48756329c6ae07ac924749cfd7d6a32de4a2e",
     "arches": [
       "amd64"
     ],
@@ -406,7 +406,7 @@
     "id": "dev.sinty.slides",
     "name": "Slides",
     "repo": "singularity-slides",
-    "commit": "f91c2726c4c5dbf6d86fe9429be9a614285e788b",
+    "commit": "a5dd38526922397236d5d1e62572a66321fd3aa4",
     "arches": [
       "amd64"
     ],
@@ -418,7 +418,7 @@
     "id": "dev.sinty.spreadsheet",
     "name": "Spreadsheet",
     "repo": "singularity-spreadsheet",
-    "commit": "fadf93ecc812161f65b0e04a75f742520f54658b",
+    "commit": "8b45cdcefa1380989c9104fc91de02fd84defe97",
     "arches": [
       "amd64"
     ],
@@ -431,7 +431,7 @@
     "id": "dev.sinty.tasks",
     "name": "Tasks",
     "repo": "singularity-tasks",
-    "commit": "26285e3ea0e0dd3e17ca18b8c2304c4e15fddedf",
+    "commit": "4badf9b2661fabfa77319456e2033405a86c9144",
     "arches": [
       "amd64"
     ],
@@ -445,7 +445,7 @@
     "id": "dev.sinty.translate",
     "name": "Translate",
     "repo": "singularity-translate",
-    "commit": "78040f4a5d236cb022aca3a123bba51a49be5dcd",
+    "commit": "cbee4923fee1cb00838d12e2ae17881cc24a77a5",
     "arches": [
       "amd64"
     ],
@@ -460,7 +460,7 @@
     "id": "dev.sinty.vector",
     "name": "Vector",
     "repo": "singularity-vector",
-    "commit": "bbcc46ea83b4cff1a5b4787705e5375f2f4ca645",
+    "commit": "c1dfb2eee6174a232ae7da949ad8a1ffd855c4e6",
     "arches": [
       "amd64"
     ],
@@ -472,7 +472,7 @@
     "id": "dev.sinty.videos",
     "name": "Videos",
     "repo": "singularity-videos",
-    "commit": "80b1beb9f0ec9e68ff2086c343ec6bfebeba85a4",
+    "commit": "5ee7628868886eb4e9357d6289fb9ead117e53d5",
     "arches": [
       "amd64"
     ],
@@ -485,7 +485,7 @@
     "id": "dev.sinty.voice",
     "name": "Recorder",
     "repo": "singularity-voice",
-    "commit": "e11904d5bdc75f5284b9ef282cae08268bab6774",
+    "commit": "2064834d19effd17d369710a92257e9b0f80c2a0",
     "arches": [
       "amd64"
     ],
@@ -497,7 +497,7 @@
     "id": "dev.sinty.wave",
     "name": "Wave",
     "repo": "singularity-wave",
-    "commit": "68628a0386388c18384d4dc1f156f70e08099374",
+    "commit": "b04fc792a95f4b07fd0136ba1dfb67756c37c638",
     "arches": [
       "amd64"
     ],
@@ -509,7 +509,7 @@
     "id": "dev.sinty.write",
     "name": "Write",
     "repo": "singularity-write",
-    "commit": "bab34451146478d4938fd4153666ef3622b12e79",
+    "commit": "a76eb7ccce7880fd38e45646e2f5f9f3079ab590",
     "arches": [
       "amd64"
     ],
