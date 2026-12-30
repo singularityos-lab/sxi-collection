@@ -54,7 +54,7 @@ if grep -rlaF 'parent="GtkSingularity' "$work/stage" >/dev/null; then
 fi
 
 payload="$work/stage$prefix"
-rm -rf "$payload/include" "$payload/lib/pkgconfig" "$payload/share/vala" "$payload/share/locale"
+rm -rf "$payload/include" "$payload/lib/pkgconfig" "$payload/share/vala"
 while IFS= read -r -d '' link; do
   real=$(readlink -f "$link")
   case "$real" in

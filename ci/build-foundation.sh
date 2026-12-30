@@ -73,7 +73,7 @@ ninja -C "$work/build"
 DESTDIR="$work/stage" meson install -C "$work/build" --no-rebuild --skip-subprojects
 
 payload="$work/stage$prefix"
-rm -rf "$payload/include" "$payload/lib/pkgconfig" "$payload/share/vala" "$payload/share/locale"
+rm -rf "$payload/include" "$payload/lib/pkgconfig" "$payload/share/vala"
 while IFS= read -r -d '' link; do
   real=$(readlink -f "$link")
   case "$real" in
